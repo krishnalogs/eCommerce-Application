@@ -61,3 +61,9 @@ test/tracetesting/tracetesting-vars.yaml
 *.tfstate.*
 terraform.tfvars
 .terraform.lock.hcl
+
+# Terraform
+infrafiles/.terraform/
+*.tfstate
+*.tfstate.*
+terraform.tfvars
